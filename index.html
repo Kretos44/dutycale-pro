@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NCS DutyCalc Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NCS DutyCalc PRO</h1>
+        <p>Real Customs Calculation</p>
+
+        <label>Select Item Type:</label>
+        <select id="itemType">
+            <option value="vehicle_20">Vehicle - 20% Duty</option>
+            <option value="vehicle_35">Luxury Vehicle - 35% Duty</option>
+            <option value="electronics_20">Electronics - 20% Duty</option>
+            <option value="rice_30">Rice/Food - 30% Duty</option>
+            <option value="general_10">General Goods - 10% Duty</option>
+        </select>
+
+        <label>FOB Value ($):</label>
+        <input type="number" id="fob" placeholder="10000">
+
+        <label>Freight ($):</label>
+        <input type="number" id="freight" value="2000">
+
+        <label>Insurance ($):</label>
+        <input type="number" id="insurance" value="500">
+
+        <label>Exchange Rate (₦ to $):</label>
+        <input type="number" id="rate" value="1500">
+
+        <button onclick="calculatePro()">Calculate Full Duty</button>
+        <button onclick="window.print()" style="background:#2196F3; margin-top:10px;">🖨️ Print Receipt</button>
+        <button onclick="shareWhatsApp()" style="background:#25D366; margin-top:10px;">📱 Share to WhatsApp</button>
+        <div id="resultBox">
+            <h2 id="result">Result will show here</h2>
+            <p id="breakdown"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
